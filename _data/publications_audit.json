@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:27:45+00:00",
+  "generated_at": "2026-12-14T14:27:58+00:00",
   "regular_records": 4,
   "scholar_records": 0,
   "bibtex_records": 14,
@@ -10,6 +10,7 @@
   "final_publications": 14,
   "scholar_added_titles": [],
   "bibtex_added_titles": [
+    "Photon statistics of spatially structured phase-conjugated light",
     "Classification of Two-Mode Laguerre–Gaussian Polarization Textures",
     "All-optical turbulence mitigation for free-space quantum key distribution using stimulated parametric down-conversion",
     "Description of single-photon orbital angular momentum conjugation with stimulated parametric down-conversion",
@@ -18,8 +19,7 @@
     "Secure communication using low dimensional topological elements",
     "Optical framed knots as information carriers",
     "Cylindrical vector beam generator using a two-element interferometer",
-    "Generation of light beams with custom orbital angular momentum and tunable transverse intensity symmetries",
-    "Photon statistics of spatially structured phase-conjugated light"
+    "Generation of light beams with custom orbital angular momentum and tunable transverse intensity symmetries"
   ],
   "bibtex_matched_titles": [
     "Topological transitions of the generalized Pancharatnam-Berry phase",
