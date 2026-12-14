@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T14:22:00+00:00",
+  "generated_at": "2026-12-14T14:27:45+00:00",
   "regular_records": 4,
   "scholar_records": 0,
-  "bibtex_records": 13,
+  "bibtex_records": 14,
   "scholar_matched": 0,
   "scholar_added": 0,
   "bibtex_matched": 4,
-  "bibtex_added": 9,
-  "final_publications": 13,
+  "bibtex_added": 10,
+  "final_publications": 14,
   "scholar_added_titles": [],
   "bibtex_added_titles": [
     "Classification of Two-Mode Laguerre–Gaussian Polarization Textures",
@@ -18,7 +18,8 @@
     "Secure communication using low dimensional topological elements",
     "Optical framed knots as information carriers",
     "Cylindrical vector beam generator using a two-element interferometer",
-    "Generation of light beams with custom orbital angular momentum and tunable transverse intensity symmetries"
+    "Generation of light beams with custom orbital angular momentum and tunable transverse intensity symmetries",
+    "Photon statistics of spatially structured phase-conjugated light"
   ],
   "bibtex_matched_titles": [
     "Topological transitions of the generalized Pancharatnam-Berry phase",
