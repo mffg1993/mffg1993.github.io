@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:27:45+00:00",
+  "generated_at": "2026-12-28T23:59:14+00:00",
   "orcid": "0000-0003-1358-2049",
   "orcid_url": "https://orcid.org/0000-0003-1358-2049",
   "scholar_id": "FzMu3LkAAAAJ",
@@ -14,6 +14,90 @@
   "scholar_generated_at": null,
   "bibtex_file": "_data/publications_verified.bib",
   "works": [
+    {
+      "title": "Phase singularities as observables: From optical curiosities to probes of wavefronts, matter, and beyond",
+      "authors": [
+        {
+          "name": "Manuel F. Ferrer-García",
+          "orcid": "0000-0003-1358-2049",
+          "is_me": true
+        },
+        {
+          "name": "Carlos López-Mariscal",
+          "orcid": null,
+          "is_me": false
+        },
+        {
+          "name": "Mateusz Szatkowski",
+          "orcid": null,
+          "is_me": false
+        }
+      ],
+      "venue": "Journal of Optics",
+      "year": 2026,
+      "publication_date": "2026-12-18",
+      "type": "article",
+      "doi": "10.1088/2040-8986/aed0cb",
+      "url": "https://doi.org/10.1088/2040-8986/aed0cb",
+      "open_access_url": "https://iopscience.iop.org/article/10.1088/2040-8986/aed0cb/pdf",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": "IOP Publishing",
+      "data_source": "Verified BibTeX",
+      "data_sources": [
+        "Verified BibTeX"
+      ],
+      "bibtex_key": "ferrer2026singularities",
+      "verified": true
+    },
+    {
+      "title": "Post-fabrication aging of fused-silica optical waveguides written with 1030-nm femtosecond pulses",
+      "authors": [
+        {
+          "name": "Jennifer R. Besner",
+          "orcid": null,
+          "is_me": false
+        },
+        {
+          "name": "Melika Afshar",
+          "orcid": null,
+          "is_me": false
+        },
+        {
+          "name": "Manuel F. Ferrer-Garcia",
+          "orcid": "0000-0003-1358-2049",
+          "is_me": true
+        },
+        {
+          "name": "Ravi Bhardwaj",
+          "orcid": null,
+          "is_me": false
+        },
+        {
+          "name": "Jeff S. Lundeen",
+          "orcid": null,
+          "is_me": false
+        }
+      ],
+      "venue": "arXiv preprint arXiv:2612.27452",
+      "year": 2026,
+      "publication_date": "2026-12-16",
+      "type": "misc",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2612.27452",
+      "open_access_url": "https://arxiv.org/pdf/2612.27452",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "data_source": "Verified BibTeX",
+      "data_sources": [
+        "Verified BibTeX"
+      ],
+      "bibtex_key": "besner2026aging",
+      "verified": true
+    },
     {
       "title": "Photon statistics of spatially structured phase-conjugated light",
       "authors": [

@@ -389,7 +389,7 @@ def bibtex_entry_to_work(entry: dict[str, str]) -> dict[str, Any]:
         "venue": journal,
         "year": year,
         "publication_date": (
-            f"{year_text}-01-01" if year_text else ""
+            entry.get("date") or (f"{year_text}-01-01" if year_text else "")
         ),
         "type": entry_type,
         "doi": doi or None,
