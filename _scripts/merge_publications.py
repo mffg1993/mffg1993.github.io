@@ -337,6 +337,35 @@ def display_author_name(value: str) -> str:
     return " ".join(part for part in (given, family) if part)
 
 
+def citation_name(value: str) -> str:
+    """Preserve family names as supplied in BibTeX, including compounds."""
+    value = latex_to_unicode(value).strip().replace("'", "’")
+    if "," in value:
+        family, given = (part.strip() for part in value.split(",", 1))
+    else:
+        # Fallback for imported names in given-name-first order.
+        words = value.split()
+        if len(words) < 2:
+            return value
+        start = len(words) - 1
+        while start > 1 and words[start - 1].islower():
+            start -= 1
+        given, family = " ".join(words[:start]), " ".join(words[start:])
+
+    def initials(token: str) -> str:
+        letters = token.replace(".", "")
+        if not letters:
+            return ""
+        # JB, J.B. and J. B. should all yield J. B.
+        if letters.isupper() and len(letters) <= 4:
+            return " ".join(c + "." for c in letters)
+        return letters[0].upper() + "."
+
+    prefix = " ".join("-".join(initials(t) for t in part.split("-"))
+                      for part in given.split())
+    return f"{prefix} {family}".strip()
+
+
 def author_is_me(name: str) -> bool:
     normalized = re.sub(r"[^a-z]", "", normalize_title(name))
     return "ferrer" in normalized and (
@@ -357,6 +386,7 @@ def bibtex_entry_to_work(entry: dict[str, str]) -> dict[str, Any]:
         authors.append(
             {
                 "name": name,
+                "citation_name": citation_name(raw_author),
                 "orcid": ORCID_ID if is_me else None,
                 "is_me": is_me,
             }
@@ -384,6 +414,8 @@ def bibtex_entry_to_work(entry: dict[str, str]) -> dict[str, Any]:
     pages = (entry.get("pages") or "").replace("--", "–")
 
     return {
+        **({"accepted_manuscript": True}
+           if entry.get("note", "").casefold() == "accepted manuscript" else {}),
         "title": entry.get("title", ""),
         "authors": authors,
         "venue": journal,
@@ -542,6 +574,7 @@ def merge_bibtex_duplicate(
         "pages",
         "publisher",
         "bibtex_key",
+        "accepted_manuscript",
         "verified",
     ):
         value = verified.get(field)
@@ -725,6 +758,12 @@ def merge_all_sources(
             bibtex_matched_titles.append(str(combined.get("title") or ""))
 
     for work in merged:
+        for author in work.get("authors") or []:
+            if author.get("is_me"):
+                author["citation_name"] = "M. F. Ferrer-Garcia"
+            elif not author.get("citation_name"):
+                author["citation_name"] = citation_name(author.get("name") or "")
+
         if not work.get("year"):
             work["year"] = "Undated"
 

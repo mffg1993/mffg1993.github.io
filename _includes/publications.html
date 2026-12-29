@@ -26,34 +26,39 @@
     padding-left: 0.25rem;
   }
 
-  .publication-title {
+  .publication-item .publication-title {
+    color: inherit;
     font-weight: 600;
+    text-decoration: none;
+  }
+
+  .publication-item a.publication-title:hover,
+  .publication-item a.publication-title:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: .16em;
   }
 
   .publication-authors,
   .publication-venue {
     display: block;
-    margin-top: 0.15rem;
+    margin-top: .15rem;
+  }
+
+  .publication-author {
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 
   .publication-links {
-    display: block;
-    margin-top: 0.35rem;
+    font-size: .88em;
+    color: #495057;
   }
 
-  .publication-link {
-    border: 1px solid #cfcfcf;
-    border-radius: 3px;
-    display: inline-block;
-    font-size: 0.78rem;
-    line-height: 1;
-    margin: 0.15rem 0.35rem 0.15rem 0;
-    padding: 0.32rem 0.45rem;
-    text-decoration: none;
-  }
-
-  .publication-link:hover {
-    text-decoration: none;
+  .publication-links a {
+    color: #205e76;
+    text-underline-offset: .15em;
+    white-space: nowrap;
   }
 
   .publication-empty {
@@ -118,63 +123,43 @@
 
       <li class="publication-item">
         {% if publication.url %}
-          <a class="publication-title" href="{{ publication.url }}">{{ publication.title }}</a>
+          <a class="publication-title" href="{{ publication.url | escape }}">{{ publication.title | escape }}</a>
         {% else %}
-          <span class="publication-title">{{ publication.title }}</span>
+          <span class="publication-title">{{ publication.title | escape }}</span>
         {% endif %}
 
         {% if publication.authors and publication.authors.size > 0 %}
           <span class="publication-authors">
-            {% for author in publication.authors %}
-              {% if author.is_me %}
-                <strong>{{ author.name }}</strong>
-              {% else %}
-                {{ author.name }}
-              {% endif %}
-              {% unless forloop.last %}, {% endunless %}
-            {% endfor %}
+            {%- for author in publication.authors -%}
+              {%- assign label = author.citation_name | default: author.name | escape -%}
+              {%- unless forloop.first %}, {% endunless -%}
+              <span class="publication-author">{% if author.is_me %}<strong>{{ label }}</strong>{% else %}{{ label }}{% endif %}</span>
+            {%- endfor -%}
           </span>
         {% endif %}
 
         <span class="publication-venue">
-          {% if publication.venue %}
-            <em>{{ publication.venue }}</em>
-          {% endif %}
-
-          {% if publication.volume %}
-            {% if publication.venue %}, {% endif %}{{ publication.volume }}
-          {% endif %}
-
-          {% if publication.issue %}
-            ({{ publication.issue }})
-          {% endif %}
-
-          {% if publication.pages %}
-            : {{ publication.pages }}
-          {% endif %}
-
-          {% if publication.year %}
-            {% if publication.venue or publication.volume or publication.issue or publication.pages %}, {% endif %}
-            {{ publication.year }}
-          {% endif %}
-        </span>
-
-        <span class="publication-links">
-          {% if publication.doi %}
-            <a class="publication-link" href="https://doi.org/{{ publication.doi }}">DOI</a>
-          {% endif %}
-
-          {% if publication.open_access_url %}
-            <a class="publication-link" href="{{ publication.open_access_url }}">Open access</a>
-          {% endif %}
-
-          {% if publication.cited_by_count and publication.cited_by_count > 0 %}
-            <span class="publication-link">
-              {{ publication.cited_by_count }}
-              {% if publication.cited_by_count == 1 %}citation{% else %}citations{% endif %}
-              · {{ publication.citation_source }}
-            </span>
-          {% endif %}
+          {%- if publication.venue contains 'arXiv:' -%}
+            <em>arXiv</em>:{{ publication.venue | split: 'arXiv:' | last | strip | escape }}
+          {%- else -%}
+            {%- if publication.venue %}<em>{{ publication.venue | escape }}</em>{% endif -%}
+            {%- if publication.volume %} <strong>{{ publication.volume | escape }}</strong>{% endif -%}
+            {%- if publication.issue %}({{ publication.issue | escape }}){% endif -%}
+            {%- if publication.pages %}, {{ publication.pages | escape }}{% endif -%}
+            {%- if publication.accepted_manuscript and publication.volume == nil %}, accepted manuscript{% endif -%}
+          {%- endif -%}
+          {%- if publication.year %} ({{ publication.year }}){% endif -%}
+          <span class="publication-links">
+            {%- if publication.doi -%}
+              &#32;·&nbsp;<a href="https://doi.org/{{ publication.doi | escape }}">DOI</a>
+            {%- endif -%}
+            {%- if publication.open_access_url -%}
+              &#32;·&nbsp;<a href="{{ publication.open_access_url | escape }}">Open access</a>
+            {%- endif -%}
+            {%- if publication.cited_by_count and publication.cited_by_count > 0 -%}
+              &#32;·&nbsp;<span>{{ publication.cited_by_count }} citation{% unless publication.cited_by_count == 1 %}s{% endunless %} ({{ publication.citation_source | escape }})</span>
+            {%- endif -%}
+          </span>
         </span>
       </li>
 

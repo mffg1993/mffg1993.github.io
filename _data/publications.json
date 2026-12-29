@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:59:14+00:00",
+  "generated_at": "2026-12-29T00:09:18+00:00",
   "orcid": "0000-0003-1358-2049",
   "orcid_url": "https://orcid.org/0000-0003-1358-2049",
   "scholar_id": "FzMu3LkAAAAJ",
@@ -15,20 +15,24 @@
   "bibtex_file": "_data/publications_verified.bib",
   "works": [
     {
+      "accepted_manuscript": true,
       "title": "Phase singularities as observables: From optical curiosities to probes of wavefronts, matter, and beyond",
       "authors": [
         {
           "name": "Manuel F. Ferrer-García",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Carlos López-Mariscal",
+          "citation_name": "C. López-Mariscal",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Mateusz Szatkowski",
+          "citation_name": "M. Szatkowski",
           "orcid": null,
           "is_me": false
         }
@@ -56,26 +60,31 @@
       "authors": [
         {
           "name": "Jennifer R. Besner",
+          "citation_name": "J. R. Besner",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Melika Afshar",
+          "citation_name": "M. Afshar",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Manuel F. Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Ravi Bhardwaj",
+          "citation_name": "R. Bhardwaj",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Jeff S. Lundeen",
+          "citation_name": "J. S. Lundeen",
           "orcid": null,
           "is_me": false
         }
@@ -99,40 +108,111 @@
       "verified": true
     },
     {
+      "title": "Description of single-photon orbital angular momentum conjugation with stimulated parametric down-conversion",
+      "authors": [
+        {
+          "name": "Tobey JB Luck",
+          "citation_name": "T. J. B. Luck",
+          "orcid": null,
+          "is_me": false
+        },
+        {
+          "name": "Aarón A Aguilar-Cardoso",
+          "citation_name": "A. A. Aguilar-Cardoso",
+          "orcid": null,
+          "is_me": false
+        },
+        {
+          "name": "Cheng Li",
+          "citation_name": "C. Li",
+          "orcid": null,
+          "is_me": false
+        },
+        {
+          "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
+          "orcid": "0000-0003-1358-2049",
+          "is_me": true
+        },
+        {
+          "name": "Jeremy Upham",
+          "citation_name": "J. Upham",
+          "orcid": null,
+          "is_me": false
+        },
+        {
+          "name": "Jeff S Lundeen",
+          "citation_name": "J. S. Lundeen",
+          "orcid": null,
+          "is_me": false
+        },
+        {
+          "name": "Robert W Boyd",
+          "citation_name": "R. W. Boyd",
+          "orcid": null,
+          "is_me": false
+        }
+      ],
+      "venue": "Journal of the Optical Society of America B",
+      "year": 2026,
+      "publication_date": "2026-03-01",
+      "type": "article",
+      "doi": "10.1364/josab.578036",
+      "url": "https://doi.org/10.1364/josab.578036",
+      "open_access_url": null,
+      "volume": "43",
+      "issue": "3",
+      "pages": "A37–A45",
+      "publisher": "Optica Publishing Group",
+      "data_source": "Verified BibTeX",
+      "data_sources": [
+        "Verified BibTeX"
+      ],
+      "bibtex_key": "luck2025description",
+      "verified": true
+    },
+    {
       "title": "Photon statistics of spatially structured phase-conjugated light",
       "authors": [
         {
           "name": "Aaron A. Aguilar-Cardoso",
+          "citation_name": "A. A. Aguilar-Cardoso",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Tobey J.B. Luck",
+          "citation_name": "T. J. B. Luck",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Manuel F. Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Cheng Li",
+          "citation_name": "C. Li",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Jeremy Upham",
+          "citation_name": "J. Upham",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Jeff S. Lundeen",
+          "citation_name": "J. S. Lundeen",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Robert W. Boyd",
+          "citation_name": "R. W. Boyd",
           "orcid": null,
           "is_me": false
         }
@@ -160,16 +240,19 @@
       "authors": [
         {
           "name": "L. E. Lara Rosales",
+          "citation_name": "L. E. Lara Rosales",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "M. F. Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "B. M. Rodríguez-Lara",
+          "citation_name": "B. M. Rodríguez-Lara",
           "orcid": null,
           "is_me": false
         }
@@ -197,36 +280,43 @@
       "authors": [
         {
           "name": "Aarón A Aguilar-Cardoso",
+          "citation_name": "A. A. Aguilar-Cardoso",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Cheng Li",
+          "citation_name": "C. Li",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Tobey JB Luck",
+          "citation_name": "T. J. B. Luck",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Jeremy Upham",
+          "citation_name": "J. Upham",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Jeff S Lundeen",
+          "citation_name": "J. S. Lundeen",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Robert W Boyd",
+          "citation_name": "R. W. Boyd",
           "orcid": null,
           "is_me": false
         }
@@ -235,8 +325,8 @@
       "year": 2026,
       "publication_date": "2026-01-01",
       "type": "article",
-      "doi": null,
-      "url": null,
+      "doi": "10.1364/optica.583778",
+      "url": "https://doi.org/10.1364/optica.583778",
       "open_access_url": null,
       "volume": "13",
       "issue": "3",
@@ -254,36 +344,43 @@
       "authors": [
         {
           "name": "AA Aguilar-Cardoso",
+          "citation_name": "A. A. Aguilar-Cardoso",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "C Li",
+          "citation_name": "C. Li",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "TJB Luck",
+          "citation_name": "T. J. B. Luck",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "J Upham",
+          "citation_name": "J. Upham",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "JS Lundeen",
+          "citation_name": "J. S. Lundeen",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "RW Boyd",
+          "citation_name": "R. W. Boyd",
           "orcid": null,
           "is_me": false
         }
@@ -292,8 +389,8 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "type": "article",
-      "doi": null,
-      "url": null,
+      "doi": "10.1103/g22l-cgr1",
+      "url": "https://doi.org/10.1103/g22l-cgr1",
       "open_access_url": null,
       "volume": "112",
       "issue": "4",
@@ -311,31 +408,37 @@
       "authors": [
         {
           "name": "Lukas Scarfe",
+          "citation_name": "L. Scarfe",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Felix Hufnagel",
+          "citation_name": "F. Hufnagel",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Alessio D’Errico",
+          "citation_name": "A. D’Errico",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Khabat Heshami",
+          "citation_name": "K. Heshami",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Ebrahim Karimi",
+          "citation_name": "E. Karimi",
           "orcid": null,
           "is_me": false
         }
@@ -344,8 +447,8 @@
       "year": 2025,
       "publication_date": "2025-01-01",
       "type": "article",
-      "doi": null,
-      "url": null,
+      "doi": "10.1038/s42005-025-01986-6",
+      "url": "https://doi.org/10.1038/s42005-025-01986-6",
       "open_access_url": null,
       "volume": "8",
       "issue": "1",
@@ -359,97 +462,46 @@
       "verified": true
     },
     {
-      "title": "Description of single-photon orbital angular momentum conjugation with stimulated parametric down-conversion",
-      "authors": [
-        {
-          "name": "Tobey JB Luck",
-          "orcid": null,
-          "is_me": false
-        },
-        {
-          "name": "Aarón A Aguilar-Cardoso",
-          "orcid": null,
-          "is_me": false
-        },
-        {
-          "name": "Cheng Li",
-          "orcid": null,
-          "is_me": false
-        },
-        {
-          "name": "Manuel F Ferrer-Garcia",
-          "orcid": "0000-0003-1358-2049",
-          "is_me": true
-        },
-        {
-          "name": "Jeremy Upham",
-          "orcid": null,
-          "is_me": false
-        },
-        {
-          "name": "Jeff S Lundeen",
-          "orcid": null,
-          "is_me": false
-        },
-        {
-          "name": "Robert W Boyd",
-          "orcid": null,
-          "is_me": false
-        }
-      ],
-      "venue": "Journal of the Optical Society of America B",
-      "year": 2025,
-      "publication_date": "2025-01-01",
-      "type": "article",
-      "doi": null,
-      "url": null,
-      "open_access_url": null,
-      "volume": "43",
-      "issue": "3",
-      "pages": "A37–A45",
-      "publisher": "Optica Publishing Group",
-      "data_source": "Verified BibTeX",
-      "data_sources": [
-        "Verified BibTeX"
-      ],
-      "bibtex_key": "luck2025description",
-      "verified": true
-    },
-    {
       "title": "Topological transitions of the generalized Pancharatnam-Berry phase",
       "authors": [
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Kyrylo Snizhko",
+          "citation_name": "K. Snizhko",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Alessio D’Errico",
+          "citation_name": "A. D’Errico",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Alessandro Romito",
+          "citation_name": "A. Romito",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Yuval Gefen",
+          "citation_name": "Y. Gefen",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Ebrahim Karimi",
+          "citation_name": "E. Karimi",
           "orcid": null,
           "is_me": false
         }
       ],
-      "venue": "Science advances",
+      "venue": "Science Advances",
       "year": 2023,
       "publication_date": "2023-01-01",
       "type": "article",
@@ -476,31 +528,37 @@
       "authors": [
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Avishy Carmi",
+          "citation_name": "A. Carmi",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Alessio D'Errico",
+          "citation_name": "A. D’Errico",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Hugo Larocque",
+          "citation_name": "H. Larocque",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Eliahu Cohen",
+          "citation_name": "E. Cohen",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Ebrahim Karimi",
+          "citation_name": "E. Karimi",
           "orcid": null,
           "is_me": false
         }
@@ -511,7 +569,7 @@
       "type": "article",
       "doi": null,
       "url": "https://arxiv.org/abs/2212.04350",
-      "open_access_url": null,
+      "open_access_url": "https://arxiv.org/pdf/2212.04350",
       "volume": null,
       "issue": null,
       "pages": null,
@@ -528,26 +586,31 @@
       "authors": [
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Alessio D'Errico",
+          "citation_name": "A. D’Errico",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Hugo Larocque",
+          "citation_name": "H. Larocque",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Alicia Sit",
+          "citation_name": "A. Sit",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Ebrahim Karimi",
+          "citation_name": "E. Karimi",
           "orcid": null,
           "is_me": false
         }
@@ -579,21 +642,25 @@
       "authors": [
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Yousef Alvandi",
+          "citation_name": "Y. Alvandi",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Yingwen Zhang",
+          "citation_name": "Y. Zhang",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Ebrahim Karimi",
+          "citation_name": "E. Karimi",
           "orcid": null,
           "is_me": false
         }
@@ -625,41 +692,47 @@
       "authors": [
         {
           "name": "Hugo Larocque",
+          "citation_name": "H. Larocque",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Alessio D’Errico",
+          "citation_name": "A. D’Errico",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Avishy Carmi",
+          "citation_name": "A. Carmi",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Eliahu Cohen",
+          "citation_name": "E. Cohen",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Ebrahim Karimi",
+          "citation_name": "E. Karimi",
           "orcid": null,
           "is_me": false
         }
       ],
-      "venue": "Nature communications",
+      "venue": "Nature Communications",
       "year": 2020,
       "publication_date": "2020-01-01",
       "type": "article",
-      "doi": null,
-      "url": null,
+      "doi": "10.1038/s41467-020-18792-z",
+      "url": "https://doi.org/10.1038/s41467-020-18792-z",
       "open_access_url": null,
       "volume": "11",
       "issue": "1",
@@ -677,11 +750,13 @@
       "authors": [
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Dorilian Lopez-Mago",
+          "citation_name": "D. Lopez-Mago",
           "orcid": null,
           "is_me": false
         }
@@ -713,36 +788,41 @@
       "authors": [
         {
           "name": "Job Mendoza-Hernández",
+          "citation_name": "J. Mendoza-Hernández",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Mateusz Szatkowski",
+          "citation_name": "M. Szatkowski",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Julio C Gutiérrez-Vega",
+          "citation_name": "J. C. Gutiérrez-Vega",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Dorilian Lopez-Mago",
+          "citation_name": "D. Lopez-Mago",
           "orcid": null,
           "is_me": false
         }
       ],
-      "venue": "Optics express",
+      "venue": "Optics Express",
       "year": 2019,
       "publication_date": "2019-01-01",
       "type": "article",
-      "doi": null,
-      "url": null,
+      "doi": "10.1364/oe.27.026155",
+      "url": "https://doi.org/10.1364/oe.27.026155",
       "open_access_url": null,
       "volume": "27",
       "issue": "18",
@@ -760,31 +840,35 @@
       "authors": [
         {
           "name": "Job Mendoza-Hernández",
+          "citation_name": "J. Mendoza-Hernández",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Manuel F Ferrer-Garcia",
+          "citation_name": "M. F. Ferrer-Garcia",
           "orcid": "0000-0003-1358-2049",
           "is_me": true
         },
         {
           "name": "Jorge Arturo Rojas-Santana",
+          "citation_name": "J. A. Rojas-Santana",
           "orcid": null,
           "is_me": false
         },
         {
           "name": "Dorilian Lopez-Mago",
+          "citation_name": "D. Lopez-Mago",
           "orcid": null,
           "is_me": false
         }
       ],
-      "venue": "Optics express",
+      "venue": "Optics Express",
       "year": 2019,
       "publication_date": "2019-01-01",
       "type": "article",
-      "doi": null,
-      "url": null,
+      "doi": "10.1364/oe.27.031810",
+      "url": "https://doi.org/10.1364/oe.27.031810",
       "open_access_url": null,
       "volume": "27",
       "issue": "22",
